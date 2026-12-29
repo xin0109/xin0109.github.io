@@ -7,16 +7,16 @@ Research interests: corporate finance and financial reporting.
 
 ## Education
 ### Sep 2023 – Jul 2024 | London School of Economics and Political Science | MSc Accounting and Finance, Distinction
-Corporate Finance 92, Applied Corporate Finance 76, Topics in Financial Reporting 75. Academic Representative.
+Corporate Finance 92, Applied Corporate Finance 76, Topics in Financial Reporting 75, Global Financial Systems 73. Academic Representative.
 ### Sep 2020 – Jul 2023 | University of Manchester | BSc (Hons) Management (Accounting and Finance), First Class
-Quantitative Methods for Business and Management 92, Advanced Corporate Finance 79. Student representative.
-### Aug 2022 | LSE Summer School | EC212 Introduction to Econometrics, grade A
-### 2016 – 2019 | Scots College, Wellington | International Baccalaureate Diploma. Head of International, 2019
+Quantitative Methods for Business and Management 92, Financial Derivatives 88, Advanced Corporate Finance 79. Student representative.
+### Aug 2022 | LSE Summer School | Introduction to Econometrics, grade A
+### 2016 – 2019 | Scots College, Wellington | International Baccalaureate Diploma, 37/45. Head of International, 2019
 
 ## Research
 ### Mar 2026 – now | Debt maturity disclosures and corporate investment | Independent project, in progress
 - Asks whether debt due in the second year helps explain next-year capital expenditure beyond debt due in the first.
-- Matches XBRL data to original 10-K filings in Python; panel regressions with fixed effects and firm-clustered standard errors.
+- Checks XBRL data against 10-K filings in Python; panel regressions with fixed effects and firm-clustered standard errors.
 - Found three filings whose tagged amounts were 1,000 times the amounts in the debt footnote.
 ### Nov 2026 – now | Research assistant, corporate governance and internal audit | Part-time, remote
 - Data collection, checks of extracted records against source documents, and literature review.
@@ -25,20 +25,21 @@ Quantitative Methods for Business and Management 92, Advanced Corporate Finance 
 - Three years of the acquirer's monthly returns analysed with the Fama-French three-factor model.
 
 ## Work
+### 2024 – now | One-to-one teacher | Part-time, online and in person
+Mathematics, economics, business, English and computer science for school students (IGCSE, IB, AP), and advice on university applications.
 ### 2025 – 2026 | China Construction First Group, Beijing | Finance
+Reconciled cash, prepared schedules for bank confirmations and annual accounts, and used Python to match and check records.
 ### Summer 2022 | PwC UK | Audit intern
-Tested samples of revenue and payroll transactions against client ledgers and supporting documents.
+Tested samples of revenue and payroll transactions against client ledgers and supporting documents. Received a full-time offer.
 ### Summer 2021 | B-Core Consulting | Equity research intern
-Prepared research reports on listed companies from interviews and industry sources.
-### 2024 – now | Private tutor | Mathematics, economics, English and business (part-time)
+Researched listed companies for fund clients through expert interviews, focus groups and industry sources.
+### Jan 2021 | Perella Weinberg Partners UK | Investment banking intern
 
 ## Awards
-### 2023 | Dean's Award for Achievement | University of Manchester
-### 2022, 2023 | Outstanding Achievement Award | University of Manchester
+### 2022, 2023 | Dean's Award for Achievement (2023), Outstanding Achievement Award (2022, 2023) | Manchester
 ### 2021 | Programme Prize for ranking first in year one | University of Manchester
 ### 2020 – 2023 | Social Responsibility Scholarship, £6,000 | Alliance Manchester Business School
 
 ## Skills
-### Software | | Python (pandas, statsmodels, web scraping, text parsing), Stata, Excel
-### Data | | SEC EDGAR, XBRL
+### Software | | Python (pandas, statsmodels, web scraping, text parsing), Stata, Excel, Java; SEC EDGAR and XBRL data
 ### Languages | | Mandarin (native), English (fluent), Japanese (conversational)

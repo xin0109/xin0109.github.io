@@ -16,7 +16,7 @@ const { lead, sections } = renderBody(body, { posts: [], lang: 'en' });
 const font = pathToFileURL(path.join(ROOT, 'static', 'fonts', 'newsreader.woff2'));
 const page = `<!doctype html><html lang="en-GB"><meta charset="utf-8"><title>${meta.title}</title><style>
 @font-face{font-family:Newsreader;src:url("${font}");font-weight:200 800}
-@page{size:A4;margin:14mm 16mm 12mm}
+@page{size:A4;margin:12mm 16mm 10mm}
 *{box-sizing:border-box}body{margin:0;font:400 9.5pt/1.36 Newsreader,serif;word-spacing:.07em;color:#111}
 h1,h2,h3,p,ul{margin:0}a{color:inherit;text-decoration:none}
 h1{font-size:25pt;font-weight:600;letter-spacing:-.02em;line-height:1.1}

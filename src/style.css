@@ -12,6 +12,7 @@
 [data-world=cliffs]   { --ground: #1d5f6b; --ink: #fff;    --soft: #cfe2e2; --mark: #f0d9a8; --line: #ffffff4d; --sky: #0c2a33; }
 [data-world=sea]      { --ground: #3b628a; --ink: #fff;    --soft: #dbe5ee; --mark: #ffb9c1; --line: #ffffff4d; --sky: #101d31; }
 [data-world=city]     { --ground: #20272b; --ink: #f1f3f4; --soft: #b9c2c7; --mark: #dfc9ae; --line: #ffffff38; --sky: #fff; }
+[data-world=ginkgo]   { --ground: #9c4029; --ink: #fff6ea; --soft: #f5d9c5; --mark: #f3c64a; --line: #fff6ea4d; --sky: #fff; --veil: #1d0f08d9; }
 [data-world=sand]     { --ground: #dcb066; --ink: #22170a; --soft: #4f3a19; --mark: #7d4a10; --line: #22170a4d; --sky: #fff; --veil: #1f2322b3; }
 [data-world=platform] { --ground: #143a2d; --ink: #f2f3dd; --soft: #bccbb6; --mark: #ff6a55; --line: #f2f3dd40; --sky: #f2f3dd; --veil: #06170ff5; }
 [data-world=hill]     { --ground: #bfd9e2; --ink: #13262b; --soft: #33505a; --mark: #3f6a2a; --line: #13262b40; --sky: #13262b; }
@@ -225,6 +226,7 @@ th.right { white-space: normal; }
   .home .scene picture img { animation: arrive 2.4s cubic-bezier(.16, 1, .3, 1); }
   @keyframes arrive { from { transform: scale(1.06); } }
 }
+@media (max-width: 350px) { .home .scene h1 { font-size: 1.5rem; } }
 @media (prefers-reduced-motion: reduce) { .row img, .next img { transition: none; } }
 
 @media print {

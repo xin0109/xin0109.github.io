@@ -8,7 +8,7 @@ I left China for school in New Zealand at 15 and spent eight years abroad: Welli
 ### 2016–2019 | Wellington | Scots College
 ### 2020–2023 | Manchester | University of Manchester
 ### 2023–2024 | London | LSE
-### Now | Beijing
+### Now | Beijing | Teaching and research
 
 ## Outside work
 I take photographs with a Sony A7 IV and a few film cameras, one of them a Nikon L35AF. The [photos page](/photos/) has thirty of the results. Lately I have started making videos too.

@@ -6,8 +6,8 @@ const T = {
   zh: { skip: '跳到正文', nav: '页面', menu: '菜单', switch: 'English', switchLabel: 'English version', next: '下一页', all: '全部三十张照片', feed: 'RSS', draft: '草稿，只在预览里能看到。', back: '全部文章' },
 };
 const NAV = {
-  en: { research: 'Research', experience: 'Experience', projects: 'Projects', writing: 'Writing', photos: 'Photos', about: 'About' },
-  zh: { research: '研究', experience: '经历', projects: '项目', writing: '文章', photos: '照片', about: '关于' },
+  en: { research: 'Research', teaching: 'Teaching', experience: 'Experience', projects: 'Projects', writing: 'Writing', photos: 'Photos', about: 'About' },
+  zh: { research: '研究', teaching: '教学', experience: '经历', projects: '项目', writing: '文章', photos: '照片', about: '关于' },
 };
 
 export function layout(ctx, p) {
@@ -68,7 +68,7 @@ ${p.html}
 }
 
 /** The flat colour each page photograph runs into. Keep in step with --ground in style.css. */
-const GROUND = { cliffs: '#1d5f6b', sea: '#3b628a', city: '#20272b', sand: '#dcb066', platform: '#143a2d', hill: '#bfd9e2', dock: '#061524', mirror: '#cfcd8a' };
+const GROUND = { cliffs: '#1d5f6b', sea: '#3b628a', city: '#20272b', ginkgo: '#9c4029', sand: '#dcb066', platform: '#143a2d', hill: '#bfd9e2', dock: '#061524', mirror: '#cfcd8a' };
 
 function picture(scene, { alt, eager }) {
   const f = `/scenes/${scene.photo}`;
@@ -87,7 +87,7 @@ const photo = (f, lang, n, caption) => `<li style="--r:${(f.w / f.h).toFixed(3)}
 const wall = (rows, lang, caption) => `<div class="wall">${rows.map(r => `<ul class="row n${r.length}">${r.map(f => photo(f, lang, r.length, caption)).join('')}</ul>`).join('')}</div>`;
 
 /** Keeps each sentence (or Chinese clause) together, so the statement breaks where a reader would pause. */
-const phrases = s => s.split(/(?<=[。，])|(?<=\.)\s+/).filter(Boolean).map(x => `<span>${esc(x)}</span>`).join(' ');
+const phrases = s => s.split(/(?<=[。，、])|(?<=\.)\s+/).filter(Boolean).map(x => `<span>${esc(x)}</span>`).join(/[。，]/.test(s) ? '' : ' ');
 
 export function homePage(ctx, meta, body) {
   const { photos, lang } = ctx;

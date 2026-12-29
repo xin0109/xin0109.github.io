@@ -11,7 +11,7 @@ import { layout, homePage, plainPage, writingPage, photosPage, postPage, notFoun
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 export const LANGS = ['en', 'zh'];
-const PAGES = ['research', 'experience', 'projects', 'writing', 'photos', 'about'];
+const PAGES = ['research', 'teaching', 'experience', 'projects', 'writing', 'photos', 'about'];
 
 const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), 'utf8');
 
