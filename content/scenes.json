@@ -1,0 +1,10 @@
+{
+  "home":       { "photo": "cliffs",   "en": "White cliffs", "zh": "白崖" },
+  "research":   { "photo": "city",     "en": "Rain over Canary Wharf", "zh": "金丝雀码头上空的雨" },
+  "experience": { "photo": "sand",     "en": "Beach umbrellas out of season", "zh": "淡季沙滩上的草伞" },
+  "projects":   { "photo": "platform", "en": "A train at Temple station", "zh": "Temple 站进站的列车" },
+  "writing":    { "photo": "hill",     "en": "Someone on the hill", "zh": "山坡上的人" },
+  "photos":     { "photo": "dock",     "en": "Boats and lights after dark", "zh": "入夜后的船和灯" },
+  "about":      { "photo": "mirror",   "en": "Self-portrait in a station mirror, London, 2024", "zh": "地铁站凸面镜里的自拍，伦敦，2024" },
+  "404":        { "photo": "sea",      "en": "A pink house, floating", "zh": "漂在海上的粉色小房子" }
+}

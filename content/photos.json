@@ -1,0 +1,55 @@
+{
+  "home": [["s06", "c04"], ["b01", "s02", "l02", "b06"], ["c02", "s05", "b09"]],
+  "rolls": [
+    {
+      "id": "london-colour", "n": 1, "edge": "LONDON 2023-24", "en": "London, in colour", "zh": "伦敦，彩色",
+      "frames": [
+        { "id": "c04", "en": "Self-portrait in a station mirror, London, 2024", "zh": "地铁站凸面镜里的自拍，伦敦，2024", "pick": true },
+        { "id": "c06", "en": "Boats and lights after dark", "zh": "入夜后的船和灯", "pick": true },
+        { "id": "c01", "en": "Crossing by Aldgate East station", "zh": "Aldgate East 地铁站旁的路口" },
+        { "id": "c02", "en": "A yellow tree at the end of a dark street", "zh": "暗街尽头的一棵黄树" },
+        { "id": "c03", "en": "A train at Temple station", "zh": "Temple 站进站的列车" },
+        { "id": "c05", "en": "Rain over Canary Wharf", "zh": "金丝雀码头上空的雨" }
+      ]
+    },
+    {
+      "id": "london-bw", "n": 2, "edge": "LONDON 2023", "en": "London, in black and white", "zh": "伦敦，黑白",
+      "frames": [
+        { "id": "l02", "en": "Shutter and shadow", "zh": "卷帘门和影子", "pick": true },
+        { "id": "l07", "en": "Hat, shop window", "zh": "橱窗前戴帽子的人", "pick": true },
+        { "id": "l01", "en": "Curved metal wall", "zh": "弧形金属墙" },
+        { "id": "l03", "en": "Two people on an escalator", "zh": "扶梯上的两个人" },
+        { "id": "l05", "en": "Walking past posters", "zh": "走过海报墙的人" },
+        { "id": "l06", "en": "Look", "zh": "LOOK，看路" }
+      ]
+    },
+    {
+      "id": "coast", "n": 3, "edge": "SOUTH COAST 2023-24", "en": "South coast of England", "zh": "英格兰南海岸",
+      "frames": [
+        { "id": "s04", "en": "White cliffs", "zh": "白崖", "pick": true },
+        { "id": "s06", "en": "A pink house, floating", "zh": "漂在海上的粉色小房子", "pick": true },
+        { "id": "s01", "en": "A tree bent by the wind", "zh": "被风吹弯的树" },
+        { "id": "s02", "en": "Grey horse", "zh": "灰马" },
+        { "id": "s03", "en": "Two people and the sea", "zh": "两个人和海" },
+        { "id": "s05", "en": "Belle Tout lighthouse", "zh": "Belle Tout 灯塔" }
+      ]
+    },
+    {
+      "id": "china", "n": 4, "edge": "CHINA 2023-26", "en": "China, mostly Beijing", "zh": "中国，主要是北京",
+      "frames": [
+        { "id": "b02", "en": "Roadworks ahead, please go round", "zh": "前方施工，请绕行", "pick": true },
+        { "id": "b09", "en": "Yellow bike after rain", "zh": "雨后的小黄车", "pick": true },
+        { "id": "b01", "en": "Fruit stall", "zh": "水果摊" },
+        { "id": "b03", "en": "Laying a wall", "zh": "砌墙" },
+        { "id": "b04", "en": "Ring road through a fence", "zh": "隔着铁网看环路" },
+        { "id": "b05", "en": "Shared bike, ginkgo leaves", "zh": "共享单车和银杏叶" },
+        { "id": "b06", "en": "The Forbidden City", "zh": "故宫" },
+        { "id": "b07", "en": "Ginkgo over a red wall", "zh": "红墙上的银杏" },
+        { "id": "b08", "en": "Shadow of a footbridge", "zh": "过街天桥的影子" },
+        { "id": "b12", "en": "Beach umbrellas out of season", "zh": "淡季沙滩上的草伞" },
+        { "id": "b10", "en": "A straight road", "zh": "一条直路" },
+        { "id": "b11", "en": "The cat", "zh": "猫" }
+      ]
+    }
+  ]
+}

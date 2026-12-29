@@ -1,0 +1,16 @@
+{
+  "name": "xin0109-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node tools/preview.mjs",
+    "check": "node build.mjs && node tools/check.mjs",
+    "cv": "node tools/cv.mjs",
+    "photos": "python3 tools/add_photos.py"
+  },
+  "dependencies": {
+    "marked": "^18.4.5",
+    "subset-font": "^2.10.0"
+  }
+}

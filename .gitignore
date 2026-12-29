@@ -1,0 +1,5 @@
+node_modules/
+content/drafts/
+_site/
+.DS_Store
+.env
