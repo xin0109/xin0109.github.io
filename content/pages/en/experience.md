@@ -7,7 +7,7 @@ description: Education and work of Xin Ni. MSc Accounting and Finance from LSE w
 ## Work
 ### Since Nov 2026 | Research assistant | Part-time, remote
 Corporate governance and internal audit.
-### Since 2024 | One-to-one teacher | Part-time
+### Since 2021 | One-to-one teacher | Part-time
 Mathematics, economics, business, English and computer science, and help with university applications. There is more on the [teaching page](/teaching/).
 ### 2025–2026 | China Construction First Group | Finance, Beijing
 Reconciled cash against bank records, and prepared schedules for bank confirmations and the annual accounts. Used Python to match and check records.

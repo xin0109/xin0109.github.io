@@ -11,7 +11,7 @@ I teach school students one to one, and work part-time as a research assistant o
 *Updated 29 December 2026.*
 
 ## Selected work
-### 2024– | [One-to-one teaching](/teaching/) | Maths, economics, English and more
+### 2021– | [One-to-one teaching](/teaching/) | Maths, economics, English and more
 ### 2026 | [Debt maturity disclosures and corporate investment](/research/#debt-maturity) | Research, in progress
 ### 2026 | [Encore词卡](/projects/#encore) | WeChat flashcards, in testing
 ### 2026 | [AI 每日雷达](/projects/#radar) | Daily AI digest, open source

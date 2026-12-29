@@ -25,7 +25,7 @@ Quantitative Methods for Business and Management 92, Financial Derivatives 88, A
 - Three years of the acquirer's monthly returns analysed with the Fama-French three-factor model.
 
 ## Work
-### 2024 – now | One-to-one teacher | Part-time, online and in person
+### 2021 – now | One-to-one teacher | Part-time, online and in person
 Mathematics, economics, business, English and computer science for school students (IGCSE, IB, AP), and advice on university applications.
 ### 2025 – 2026 | China Construction First Group, Beijing | Finance
 Reconciled cash, prepared schedules for bank confirmations and annual accounts, and used Python to match and check records.
