@@ -19,7 +19,9 @@ Quantitative Methods for Business and Management 92, Financial Derivatives 88, A
 - Checks XBRL data against 10-K filings in Python; panel regressions with fixed effects and firm-clustered standard errors.
 - Found three filings whose tagged amounts were 1,000 times the amounts in the debt footnote.
 ### Nov 2026 – now | Research assistant, corporate governance and internal audit | Part-time, remote
-- Data collection, checks of extracted records against source documents, and literature review.
+- Build a dataset from Chinese listed companies' CNINFO filings in Python: crawling, text extraction, matching and deduplication.
+- Check samples against source documents; analyse coverage and missing data for each variable by year and market.
+- Review how earlier studies measure variables and address endogeneity.
 ### 2023 | Medco Health's acquisition of Accredo Health | Undergraduate dissertation, Manchester
 - Event study of daily returns: five-day abnormal return of about 40% for the target, not significant for the acquirer.
 - Three years of the acquirer's monthly returns analysed with the Fama-French three-factor model.
@@ -41,5 +43,5 @@ Researched listed companies for fund clients through expert interviews, focus gr
 ### 2020 – 2023 | Social Responsibility Scholarship, £6,000 | Alliance Manchester Business School
 
 ## Skills
-### Software | | Python (pandas, statsmodels, web scraping, text parsing), Stata, Excel, Java; SEC EDGAR and XBRL data
+### Software | | Python (pandas, statsmodels, web scraping, text parsing), Stata, Excel, Java; SEC EDGAR, XBRL, CNINFO
 ### Languages | | Mandarin (native), English (fluent), Japanese (conversational)

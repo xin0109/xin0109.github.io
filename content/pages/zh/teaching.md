@@ -29,4 +29,4 @@ IB 的计算机科学（HL）是我自学的，考了 6 分，满分 7 分。
 
 我自己从惠灵顿到曼彻斯特，再到 LSE，读本科时给[曼大商学院博客](/zh/writing/)写过学习和实习的文章。我还有一个分享留学经验的小红书账号，有 700 多个粉丝。
 
-高中时我担任国际学生长，在曼大和 LSE 都做过学生代表，这些写在[经历页](/zh/experience/#roles)。
+高中时我担任国际学生长（[学校的采访](https://www.scotscollege.school.nz/community/collegians/xin-ni)），在曼大和 LSE 都做过学生代表，这些写在[经历页](/zh/experience/#roles)。

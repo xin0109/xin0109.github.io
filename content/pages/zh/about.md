@@ -6,6 +6,7 @@ description: 关于倪鑫。从中国到惠灵顿、曼彻斯特、伦敦，再�
 
 ## 去过的城市
 ### 2016–2019 | 惠灵顿 | Scots College
+刚去时很内向，几乎不会说英语，毕业时是国际学生长。2022 年学校为此[采访过我](https://www.scotscollege.school.nz/community/collegians/xin-ni)（英文）。
 ### 2020–2023 | 曼彻斯特 | 曼彻斯特大学
 ### 2023–2024 | 伦敦 | LSE
 ### 现在 | 北京 | 教学和研究

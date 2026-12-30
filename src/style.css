@@ -177,6 +177,9 @@ th:last-child, td:last-child { padding-right: 0; }
 th.right { white-space: normal; }
 
 /* App screens */
+.shot { margin-top: 20px; }
+.shot img { display: block; width: 100%; height: auto; border-radius: clamp(8px, 1vw, 14px); }
+.shot figcaption { margin-top: 10px; color: var(--soft); font-size: .9375rem; }
 .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.6vw, 22px); margin-block: 26px 14px; }
 .shots img { border-radius: clamp(10px, 1.4vw, 20px); }
 .shots + p { color: var(--soft); }

@@ -29,4 +29,4 @@ I help students and families choose courses, plan undergraduate and master's app
 
 I went from Wellington to Manchester and then to LSE, and wrote about studying and internships for the [Manchester business school blog](/writing/). I also run a Xiaohongshu account about studying abroad, with more than 700 followers.
 
-At school I was Head of International, and I was a student representative at both Manchester and LSE. Those roles are on the [experience page](/experience/#roles).
+At school I was Head of International ([an interview with the school](https://www.scotscollege.school.nz/community/collegians/xin-ni)), and I was a student representative at both Manchester and LSE. Those roles are on the [experience page](/experience/#roles).

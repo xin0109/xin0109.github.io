@@ -6,6 +6,7 @@ I left China for school in New Zealand at 15 and spent eight years abroad: Welli
 
 ## Places
 ### 2016–2019 | Wellington | Scots College
+I arrived shy and barely speaking English, and finished as Head of International. The school [interviewed me about it](https://www.scotscollege.school.nz/community/collegians/xin-ni) in 2022.
 ### 2020–2023 | Manchester | University of Manchester
 ### 2023–2024 | London | LSE
 ### Now | Beijing | Teaching and research
