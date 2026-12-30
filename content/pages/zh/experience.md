@@ -34,7 +34,7 @@ description: 倪鑫的教育和工作经历。LSE 会计与金融硕士（Distin
 ### 2023 年 6 月 | 与新西兰总理交流 | 北京
 作为学生代表，在新西兰驻华大使馆的[“Showcasing New Zealand”活动](https://www.enz.govt.nz/news-and-research/ed-news/new-zealand-education-in-focus-during-prime-ministers-trip-to-china)上，与时任总理克里斯·希普金斯和贸易代表团交流国际教育。
 
-<figure class="shot"><img src="/img/nz-embassy-2023.webp" srcset="/img/nz-embassy-2023-m.webp 900w, /img/nz-embassy-2023.webp 1620w" sizes="(max-width: 860px) 100vw, 60vw" alt="倪鑫、希普金斯和另外四位来宾在使馆的新西兰教育展板前合影，手里拿着几维鸟牌子" width="1620" height="1080" loading="lazy"><figcaption>活动上与希普金斯和其他来宾合影。© <a href="https://weibo.com/u/5041530878">新西兰驻华大使馆</a>，发布于微博。</figcaption></figure>
+<figure class="shot"><img src="/img/nz-embassy-2023.webp" srcset="/img/nz-embassy-2023-m.webp 900w, /img/nz-embassy-2023.webp 1620w" sizes="(max-width: 860px) 100vw, 60vw" alt="倪鑫、希普金斯和另外四位来宾在使馆的新西兰教育展板前合影，手里拿着几维鸟牌子" width="1620" height="1080" loading="lazy"><figcaption>活动上与希普金斯（左三）和其他来宾合影，右二是我。© <a href="https://weibo.com/u/5041530878">新西兰驻华大使馆</a>，发布于微博。</figcaption></figure>
 ### 2021–2022 | 社会责任活动项目负责人
 策划活动并管理预算，包括循环经济工作坊和世界经济论坛达沃斯实验室的上海活动。
 ### 2020–2022 | 学生代表、学生大使 | 曼彻斯特大学
