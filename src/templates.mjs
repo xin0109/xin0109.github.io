@@ -2,8 +2,8 @@ import { esc } from './markdown.mjs';
 export { esc };
 
 const T = {
-  en: { skip: 'Skip to content', nav: 'Pages', menu: 'Menu', switch: '中文', switchLabel: '中文版', next: 'Next page', all: 'All thirty photographs', feed: 'RSS', draft: 'Draft. This page is only visible in the preview.', back: 'All writing' },
-  zh: { skip: '跳到正文', nav: '页面', menu: '菜单', switch: 'English', switchLabel: 'English version', next: '下一页', all: '全部三十张照片', feed: 'RSS', draft: '草稿，只在预览里能看到。', back: '全部文章' },
+  en: { skip: 'Skip to content', nav: 'Pages', menu: 'Menu', switch: '中文', switchLabel: '中文版', next: 'Next page', all: 'All thirty photographs', feed: 'RSS', draft: 'Draft. This page is only visible in the preview.', back: 'All writing', reach: (mail, cv) => `To get in touch, write to ${mail}. My CV is <a href="${cv}">one page (PDF)</a>.` },
+  zh: { skip: '跳到正文', nav: '页面', menu: '菜单', switch: 'English', switchLabel: 'English version', next: '下一页', all: '全部三十张照片', feed: 'RSS', draft: '草稿，只在预览里能看到。', back: '全部文章', reach: (mail, cv) => `想联系我，请写邮件到 ${mail}。也可以看我的<a href="${cv}">一页简历（PDF）</a>。` },
 };
 const NAV = {
   en: { research: 'Research', teaching: 'Teaching', experience: 'Experience', projects: 'Projects', writing: 'Writing', photos: 'Photos', about: 'About' },
@@ -18,7 +18,8 @@ export function layout(ctx, p) {
   const nav = Object.entries(NAV[lang]).map(([k, v]) => `<a href="${ctx.base}${k}/"${p.name === k ? ` aria-current="${p.article ? 'true' : 'page'}"` : ''}>${v}</a>`).join('');
   const scene = ctx.scenes[p.name] ?? ctx.scenes.writing;
   const order = Object.keys(NAV[lang]);
-  const next = order[(order.indexOf(p.name) + 1) % order.length];
+  // The home page already leads to research and teaching, so it ends on experience.
+  const next = p.name === 'home' ? 'experience' : order[(order.indexOf(p.name) + 1) % order.length];
   const person = p.name === 'home' ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: site.name.en, alternateName: site.name.zh, url: site.url + '/', email: 'mailto:' + site.email, sameAs: [site.linkedin, site.github] }).replace(/</g, '\\u003c')}</script>` : '';
   return `<!doctype html>
 <html lang="${lang === 'zh' ? 'zh-CN' : 'en-GB'}">
@@ -38,12 +39,12 @@ ${Object.entries(p.alternates).map(([l, u]) => `<link rel="alternate" hreflang="
 <meta property="og:description" content="${esc(p.description)}">
 <meta property="og:type" content="${p.article ? 'article' : 'website'}">
 <meta property="og:url" content="${site.url}${p.url}">
-<meta property="og:image" content="${site.url}/img/share.jpg">
+<meta property="og:image" content="${site.url}/img/share-${lang}.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="${GROUND[scene.photo]}">
 ${person}<script src="${assets.js}" type="module"></script>
 </head>
-<body class="${p.article ? 'article' : p.name}" data-world="${scene.photo}">
+<body class="${p.article ? 'article' : p.name}" data-world="${scene.paper ?? scene.photo}">
 <a class="skip" href="#main">${t.skip}</a>
 <header class="top">
 <a class="id" href="${ctx.base}"><span lang="en">Xin Ni</span> <span lang="zh-CN">倪鑫</span></a>
@@ -70,13 +71,15 @@ ${p.html}
 /** The flat colour each page photograph runs into. Keep in step with --ground in style.css. */
 const GROUND = { cliffs: '#1d5f6b', sea: '#3b628a', city: '#20272b', ginkgo: '#9c4029', sand: '#dcb066', platform: '#143a2d', hill: '#bfd9e2', dock: '#061524', mirror: '#cfcd8a' };
 
-function picture(scene, { alt, eager }) {
+function picture(scene, { alt, eager, door }) {
   const f = `/scenes/${scene.photo}`;
-  return `<picture><source media="(max-width: 640px)" srcset="${f}-tall.webp" width="960" height="1200"><img src="${f}-wide.webp" srcset="${f}-mid.webp 1200w, ${f}-wide.webp 2000w" sizes="100vw" alt="${esc(alt)}" width="${scene.w}" height="${scene.h}"${eager ? ' fetchpriority="high" decoding="sync"' : ' loading="lazy" decoding="async"'}></picture>`;
+  // The entrance cards on the home page show a strip of the photograph, cut to size.
+  const wide = door ? `src="${f}-door.webp"` : `src="${f}-wide.webp" srcset="${f}-mid.webp 1200w, ${f}-wide.webp 2000w" sizes="100vw"`;
+  return `<picture><source media="(max-width: 640px)" srcset="${f}-tall.webp" width="960" height="1200"><img ${wide} alt="${esc(alt)}" width="${scene.w}" height="${scene.h}"${eager ? ' fetchpriority="high" decoding="sync"' : ' loading="lazy" decoding="async"'}></picture>`;
 }
 const scenery = (ctx, name, inside) => {
   const s = ctx.scenes[name];
-  return `<div class="scene">${picture(s, { alt: s[ctx.lang], eager: true })}<div class="wrap">${inside}</div><p class="credit">${esc(s[ctx.lang])}</p></div>`;
+  return `<div class="scene"${s.paper ? ` data-world="${s.photo}"` : ''}>${picture(s, { alt: s[ctx.lang], eager: true })}<div class="wrap">${inside}</div><p class="credit">${esc(s[ctx.lang])}</p></div>`;
 };
 
 const label = (f, lang) => (lang === 'zh' ? `${f.no}　${f.zh}` : `${f.no}. ${f.en}`);
@@ -89,11 +92,22 @@ const wall = (rows, lang, caption) => `<div class="wall">${rows.map(r => `<ul cl
 /** Keeps each sentence (or Chinese clause) together, so the statement breaks where a reader would pause. */
 const phrases = s => s.split(/(?<=[。，、])|(?<=\.)\s+/).filter(Boolean).map(x => `<span>${esc(x)}</span>`).join(/[。，]/.test(s) ? '' : ' ');
 
+/** How to get in touch. The home, teaching and about pages say it in their own words. */
+const reach = ctx => `<div class="wrap"><p class="reach">${T[ctx.lang].reach(`<a href="mailto:${ctx.site.email}">${ctx.site.email}</a>`, ctx.lang === 'zh' ? '/xin-ni-cv-zh.pdf' : '/xin-ni-cv.pdf')}</p></div>`;
+
+/** A way in for each kind of visitor: "door-research: title | one sentence" at the top of home.md. */
+function door(ctx, meta, name) {
+  const [title, line] = (meta[`door-${name}`] ?? '').split('|').map(s => s.trim());
+  if (!title || !line) throw new Error(`home.md (${ctx.lang}): expected "door-${name}: title | one sentence"`);
+  return `<a class="door" data-world="${ctx.scenes[name].photo}" href="${ctx.base}${name}/">${picture(ctx.scenes[name], { alt: '', door: true })}<span class="door-text"><b>${esc(title)}</b> <span>${esc(line)}</span></span></a>`;
+}
+
 export function homePage(ctx, meta, body) {
   const { photos, lang } = ctx;
   const [now = '', work = '', ...rest] = body.list;
   return `${scenery(ctx, 'home', `<h1>${phrases(meta.statement)}</h1>`)}
 <div class="wrap intro">${body.lead}</div>
+<div class="doors">${door(ctx, meta, 'research')}${door(ctx, meta, 'teaching')}</div>
 <div class="wrap pair">${now}${work}</div>
 ${wall(photos.home, lang)}
 <p class="wrap more"><a href="${ctx.base}photos/">${T[lang].all}</a></p>
@@ -102,13 +116,13 @@ ${rest.length ? `<div class="chalk" data-world="chalk"><div class="wrap">${rest.
 
 export const plainPage = (ctx, meta, body) => `${scenery(ctx, meta.name, `<h1>${esc(meta.title)}</h1>`)}
 <div class="wrap intro">${body.lead}</div>
-<div class="wrap">${body.sections}</div>`;
+<div class="wrap">${body.sections}</div>${['teaching', 'about'].includes(meta.name) ? '' : reach(ctx)}`;
 
 /** Writing sits in the sky of its photograph; what does not fit there continues on the grass. */
 export function writingPage(ctx, meta, body) {
   const [first = '', ...rest] = body.list;
   return `${scenery(ctx, 'writing', `<h1>${esc(meta.title)}</h1><div class="intro">${body.lead}</div>${first}`)}
-${rest.length ? `<div class="grass" data-world="grass"><div class="wrap">${rest.join('')}</div></div>` : ''}`;
+<div class="grass" data-world="grass">${rest.length ? `<div class="wrap">${rest.join('')}</div>` : ''}${reach(ctx)}</div>`;
 }
 
 /** Marked photographs share a wide row; the others follow in rows of three or four. */

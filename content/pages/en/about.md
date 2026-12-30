@@ -14,10 +14,10 @@ I arrived shy and barely speaking English, and finished as Head of International
 ## Outside work
 I take photographs with a Sony A7 IV and a few film cameras, one of them a Nikon L35AF. The [photos page](/photos/) has thirty of the results. Lately I have started making videos too.
 
-There is a ragdoll cat in photo 30. Otherwise it is video games, R&B and hip-hop, cold brew and Manchester City.
+There is a ragdoll cat in photo 30. Otherwise it is R&B and hip-hop, cold brew and Manchester City.
 
 ## Contact
 Write to me at [xinni1901@gmail.com](mailto:xinni1901@gmail.com), in English or Chinese. I am also on [LinkedIn](https://www.linkedin.com/in/xin-ni-bb2813193) and [GitHub](https://github.com/xin0109).
 
 ## This site
-Each page opens with one of my photographs and takes its colours from it. The type is Newsreader, with Noto Serif SC for Chinese. The code was written with Claude, an AI model. There are no trackers or cookies.
+Each page opens with one of my photographs and takes its colours from it. The type is Newsreader, with Noto Serif SC for Chinese. The photographs and design choices are mine; the code was built with AI tools. There are no trackers or cookies.

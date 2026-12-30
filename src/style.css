@@ -18,6 +18,7 @@
 [data-world=hill]     { --ground: #bfd9e2; --ink: #13262b; --soft: #33505a; --mark: #3f6a2a; --line: #13262b40; --sky: #13262b; }
 [data-world=dock]     { --veil: #040d16cc; --ground: #061524; --ink: #eef3f8; --soft: #a9bccd; --mark: #f0a04b; --line: #ffffff38; --sky: #fff; }
 [data-world=chalk]    { --ground: #f4f1ea; --ink: #12292f; --soft: #4b5f61; --mark: #2f8792; --line: #12292f38; }
+[data-world=leaf]     { --ground: #f6e9c8; --ink: #2a160c; --soft: #6b4730; --mark: #b0502f; --line: #2a160c38; --sky: #fff; }
 [data-world=grass]    { --ground: #33441f; --ink: #f1f4e6; --soft: #c5cfb0; --mark: #bfd9e2; --line: #f1f4e640; }
 [data-world=mirror]   { --ground: #cfcd8a; --ink: #14241e; --soft: #3d4a33; --mark: #14614a; --line: #14241e4d; --sky: #f4f3cf; --veil: #0a1a15f0; }
 
@@ -81,6 +82,28 @@ html:lang(zh) .home .scene h1 { line-height: 1.35; }
 html:lang(zh) .intro { line-height: 1.65; }
 .intro p { max-width: 34em; }
 .intro p + p { margin-top: .7em; }
+
+/* Where the page itself is lighter than its photograph */
+[data-world=leaf] .intro { padding-top: clamp(28px, 3vw, 44px); }
+
+/* Home: two ways in, each in the colours of its page */
+.doors { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: clamp(48px, 5.6vw, 84px); }
+.door { overflow: hidden; background: var(--ground); text-decoration: none; }
+.door picture { display: block; position: relative; height: clamp(200px, 23vw, 360px); overflow: hidden; }
+.door picture::after { content: ""; position: absolute; inset: auto 0 0; height: 55%; background: linear-gradient(to top, var(--ground), transparent); }
+.door img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 80%; transition: transform 1.1s cubic-bezier(.2, .8, .2, 1); }
+.door:hover img { transform: scale(1.03); }
+.door-text { display: block; padding: 8px clamp(20px, 3vw, 48px) clamp(24px, 2.6vw, 40px) var(--gutter); }
+.door b { display: block; font-size: clamp(1.75rem, 3vw, 2.625rem); line-height: 1.15; font-weight: var(--heavy); letter-spacing: -.014em; text-decoration: underline; text-decoration-color: var(--mark); text-decoration-thickness: 3px; text-underline-offset: .18em; }
+html:lang(zh) .door b { letter-spacing: 0; line-height: 1.3; }
+.door:hover b { text-decoration-thickness: 5px; }
+.door b + span { display: block; max-width: 30em; margin-top: 12px; }
+.door + .door .door-text { padding-left: clamp(20px, 3vw, 48px); }
+
+/* How to get in touch */
+.reach { margin-top: clamp(56px, 7vw, 104px); padding-top: 26px; border-top: 1px solid var(--line); font-size: clamp(1.1875rem, 1.75vw, 1.5rem); line-height: 1.5; }
+html:lang(zh) .reach { line-height: 1.65; }
+.grass .reach { margin-top: clamp(40px, 5vw, 72px); }
 
 /* Sections */
 .sec { padding-top: clamp(56px, 7vw, 104px); }
@@ -204,7 +227,10 @@ th.right { white-space: normal; }
 @media (max-width: 640px) {
   .scene { min-height: 104vw; }
   .home .scene { min-height: min(88svh, 140vw); }
-  .home .scene > .wrap { padding-top: 88px; }
+  .home .scene > .wrap { padding-top: 84px; }
+  .doors { grid-template-columns: minmax(0, 1fr); }
+  .door picture { height: 52vw; }
+  .door .door-text, .door + .door .door-text { padding-inline: var(--gutter); }
   .scene .credit { display: none; }
   .row { flex-wrap: wrap; }
   .row.n2 li, .row.n3 li:first-child { flex-basis: 100%; }
@@ -230,10 +256,10 @@ th.right { white-space: normal; }
   @keyframes arrive { from { transform: scale(1.06); } }
 }
 @media (max-width: 350px) { .home .scene h1 { font-size: 1.5rem; } }
-@media (prefers-reduced-motion: reduce) { .row img, .next img { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .row img, .next img, .door img { transition: none; } }
 
 @media print {
-  .top, .scene picture, .end, .wall, .credit { display: none; }
+  .top, .scene picture, .end, .wall, .doors, .credit { display: none; }
   body { background: #fff; color: #000; --ink: #000; --soft: #444; --line: #bbb; }
   .scene { min-height: 0 !important; padding: 0 !important; }
   .scene::before, .scene::after { content: none; }

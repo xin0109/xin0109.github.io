@@ -25,10 +25,12 @@ for (const f of html) {
     }
   }
   if (/http-equiv="refresh"/.test(s)) continue;
-  const described = s.replace(/<a class="next"[\s\S]*?<\/a>/, ''); // the picture behind "Next page" is decoration
+  const described = s.replace(/<a class="(?:next|door)"[\s\S]*?<\/a>/g, ''); // these links have their own words, so their pictures are decoration
   for (const [img] of described.matchAll(/<img\b[^>]*>/g)) if (!/\balt="[^"]+"/.test(img)) problems.push(`${f}: picture without a description`);
   if ((s.match(/<h1\b/g) ?? []).length !== 1) problems.push(`${f}: expected exactly one main heading`);
   if (!/<title>[^<]+<\/title>/.test(s)) problems.push(`${f}: no title`);
+  const share = s.match(/property="og:image" content="https?:\/\/[^/]+([^"]+)"/)?.[1];
+  if (!share || !exists(share)) problems.push(`${f}: the share picture ${share ?? ''} is missing`);
 }
 
 // Telephone numbers never belong on the site. To search for other private words as well, list them

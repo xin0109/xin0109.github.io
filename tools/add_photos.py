@@ -24,7 +24,7 @@ def main():
     p = argparse.ArgumentParser(description="Add one photograph to the site.")
     p.add_argument("id", help="short name such as b12")
     p.add_argument("picture", type=Path)
-    p.add_argument("--scene", action="store_true", help="make the wide and tall pictures for the top of a page")
+    p.add_argument("--scene", action="store_true", help="make the pictures for the top of a page")
     p.add_argument("--focus", type=float, default=.5, help="with --scene: where the phone picture is centred, 0 (left) to 1 (right)")
     p.add_argument("--dry-run", action="store_true", help="show what would be written, write nothing")
     p.add_argument("--replace", action="store_true", help="allow overwriting an existing picture")
@@ -37,7 +37,7 @@ def main():
     if not 0 <= a.focus <= 1:
         sys.exit("--focus must be between 0 and 1.")
     out = STATIC / ("scenes" if a.scene else "photos")
-    sizes = (("wide", 2000, 62), ("mid", 1200, 62), ("tall", 1200, 62)) if a.scene else (("s", 480, 70), ("m", 960, 74), ("l", 1600, 76))
+    sizes = (("wide", 2000, 62), ("mid", 1200, 62), ("tall", 1200, 62), ("door", 1200, 52)) if a.scene else (("s", 480, 70), ("m", 960, 74), ("l", 1600, 76))
     targets = [(out / f"{a.id}-{s}.webp", side, q) for s, side, q in sizes]
     taken = [t.name for t, _, _ in targets if t.exists()]
     if taken and not a.replace:
@@ -56,6 +56,10 @@ def main():
             w = min(im.width, round(im.height * .8))
             x = max(0, min(im.width - w, round(im.width * a.focus - w / 2)))
             t = im.crop((x, 0, x + w, im.height))
+        if path.stem.endswith("-door"):  # the strip shown in an entrance card on the home page
+            h = min(im.height, round(im.width / 2.17))
+            y = round((im.height - h) * .8)
+            t = im.crop((0, y, im.width, y + h))
         t.thumbnail((side, side), Image.LANCZOS)
         if a.dry_run:
             print(f"Would write {path.name}, {t.width} x {t.height}")

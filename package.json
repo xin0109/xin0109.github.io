@@ -6,6 +6,7 @@
     "build": "node build.mjs",
     "preview": "node tools/preview.mjs",
     "check": "node build.mjs && node tools/check.mjs",
+    "links": "node tools/links.mjs",
     "cv": "node tools/cv.mjs",
     "photos": "python3 tools/add_photos.py"
   },

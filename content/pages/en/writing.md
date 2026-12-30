@@ -1,8 +1,8 @@
 ---
 title: Writing
-description: Posts Xin Ni wrote as a student for the Alliance Manchester Business School blog.
+description: Articles by Xin Ni, on checking financial data, and earlier posts for the Alliance Manchester Business School blog.
 ---
-As a student I wrote for the Manchester business school blog. Those posts are listed here.
+Notes on problems I run into while doing research, and the posts I wrote as a student for the Manchester business school blog.
 
 ## Articles
 <!-- posts -->

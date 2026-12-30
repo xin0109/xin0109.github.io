@@ -1,7 +1,7 @@
 {
   "home":       { "photo": "cliffs",   "en": "White cliffs", "zh": "白崖" },
   "research":   { "photo": "city",     "en": "Rain over Canary Wharf", "zh": "金丝雀码头上空的雨" },
-  "teaching":   { "photo": "ginkgo",   "en": "Ginkgo over a red wall, Beijing", "zh": "红墙上的银杏，北京" },
+  "teaching":   { "photo": "ginkgo", "paper": "leaf", "en": "Ginkgo over a red wall, Beijing", "zh": "红墙上的银杏，北京" },
   "experience": { "photo": "sand",     "en": "Beach umbrellas out of season", "zh": "淡季沙滩上的草伞" },
   "projects":   { "photo": "platform", "en": "A train at Temple station", "zh": "Temple 站进站的列车" },
   "writing":    { "photo": "hill",     "en": "Someone on the hill", "zh": "山坡上的人" },

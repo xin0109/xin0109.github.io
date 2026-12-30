@@ -60,7 +60,7 @@ function loadPhotos() {
 function loadScenes() {
   const scenes = JSON.parse(read('content', 'scenes.json'));
   for (const [page, s] of Object.entries(scenes)) {
-    for (const size of ['wide', 'mid', 'tall']) if (!fs.existsSync(path.join(ROOT, 'static', 'scenes', `${s.photo}-${size}.webp`))) throw new Error(`scenes.json: ${page} needs static/scenes/${s.photo}-${size}.webp`);
+    for (const size of ['wide', 'mid', 'tall', ...(['research', 'teaching'].includes(page) ? ['door'] : [])]) if (!fs.existsSync(path.join(ROOT, 'static', 'scenes', `${s.photo}-${size}.webp`))) throw new Error(`scenes.json: ${page} needs static/scenes/${s.photo}-${size}.webp`);
     [s.w, s.h] = webpSize(path.join(ROOT, 'static', 'scenes', `${s.photo}-wide.webp`));
   }
   return scenes;

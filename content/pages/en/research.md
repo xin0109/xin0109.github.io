@@ -8,12 +8,12 @@ My interests are corporate finance and financial reporting: what companies discl
 ### Since Mar 2026 | Debt maturity disclosures and corporate investment | Independent project {#debt-maturity}
 US companies report how much long-term debt falls due in each of the next five years. Measures of refinancing risk often use only the first of those years. This project asks whether the second year says anything more about how much a company goes on to invest.
 
-The data are the debt maturity figures that companies tag in their SEC filings, matched back to the original annual reports. Checking the figures against the footnotes turned up a few that were wrong by a factor of 1,000.
+The data are the debt maturity figures that companies tag in their SEC filings, matched back to the original annual reports. Checking the figures against the footnotes turned up a few that were [wrong by a factor of 1,000](/writing/thousandfold-error/).
 
-This is an early draft, prepared with help from AI tools. I am still checking and rewriting it, so there is no PDF here yet.
+The core research is my own independent work; AI tools only assisted. It is still an early draft that I am checking and rewriting, so there is no PDF here yet.
 
 ### Since Nov 2026 | Corporate governance and internal audit | Research assistant, part-time {#ra}
-I build and analyse the project's dataset, which comes from the filings of Chinese listed companies. Part of the job is working out which research questions the data can answer. The project is unpublished, so I describe the work below and leave out the data and findings.
+I work for a university academic, building and analysing the project's dataset from the filings of Chinese listed companies. Part of the job is working out which research questions the data can answer. The project is unpublished, so I describe the work below and leave out the data and findings.
 
 ## Data analysis {#data}
 What I do as a research assistant, from filing to dataset.

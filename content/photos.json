@@ -1,5 +1,5 @@
 {
-  "home": [["s06", "c04"], ["b01", "s02", "l02", "b06"], ["c02", "s05", "b09"]],
+  "home": [["s06", "b06", "b09"]],
   "rolls": [
     {
       "id": "london-colour", "n": 1, "edge": "LONDON 2023-24", "en": "London, in colour", "zh": "伦敦，彩色",

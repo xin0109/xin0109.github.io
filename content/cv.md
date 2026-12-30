@@ -11,6 +11,7 @@ Corporate Finance 92, Applied Corporate Finance 76, Topics in Financial Reportin
 ### Sep 2020 – Jul 2023 | University of Manchester | BSc (Hons) Management (Accounting and Finance), First Class
 Quantitative Methods for Business and Management 92, Financial Derivatives 88, Advanced Corporate Finance 79. Student representative.
 ### Aug 2022 | LSE Summer School | Introduction to Econometrics, grade A
+### Jan 2021 | Perella Weinberg Partners UK | Training the Street programme, financial advisory and capital markets
 ### 2016 – 2019 | Scots College, Wellington | International Baccalaureate Diploma, 37/45. Head of International, 2019
 
 ## Research
@@ -28,14 +29,13 @@ Quantitative Methods for Business and Management 92, Financial Derivatives 88, A
 
 ## Work
 ### 2021 – now | One-to-one teacher | Part-time, online and in person
-Mathematics, economics, business, English and computer science for school students (IGCSE, IB, AP), and advice on university applications.
-### 2025 – 2026 | China Construction First Group, Beijing | Finance
+Mathematics, economics, business and English for school students (IGCSE, IB, AP), and advice on university applications.
+### Jul 2025 – Dec 2026 | China Construction First Group, Beijing | Finance
 Reconciled cash, prepared schedules for bank confirmations and annual accounts, and used Python to match and check records.
 ### Summer 2022 | PwC UK | Audit intern
 Tested samples of revenue and payroll transactions against client ledgers and supporting documents. Received a full-time offer.
 ### Summer 2021 | B-Core Consulting | Equity research intern
 Researched listed companies for fund clients through expert interviews, focus groups and industry sources.
-### Jan 2021 | Perella Weinberg Partners UK | Investment banking intern
 
 ## Awards
 ### 2022, 2023 | Dean's Award for Achievement (2023), Outstanding Achievement Award (2022, 2023) | Manchester
